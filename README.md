@@ -1,54 +1,26 @@
-# React + TypeScript + Vite
+# matthewhoyland.com
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal site of Matthew Hoyland, Product Manager in Denver.
 
-Currently, two official plugins are available:
+Plain static HTML and CSS, no build step:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- `index.html`: the whole home page
+- `styles.css`: all styles
+- `404.html`: not-found page
+- `headshot.jpg`, `og-image.jpg`: photo and link-preview image
+- `Matthew-Hoyland-Resume.pdf`: current resume
+- `CNAME`: custom domain for GitHub Pages
 
-## Expanding the ESLint configuration
+## Preview locally
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+```
+python3 -m http.server 8000
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Then open http://localhost:8000.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Deploy
 
-export default tseslint.config({
-  plugins: {
-    // Add the react-x and react-dom plugins
-    'react-x': reactX,
-    'react-dom': reactDom,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended typescript rules
-    ...reactX.configs['recommended-typescript'].rules,
-    ...reactDom.configs.recommended.rules,
-  },
-})
-```
+GitHub Pages serves the site. Publish by pointing Pages at this branch's files (or copying them to the Pages branch).
+
+The previous React version lives in this repo's history on `main` (commit a4f3ce0) if it is ever needed.
