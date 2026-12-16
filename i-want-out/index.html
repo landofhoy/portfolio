@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I Want Out case study | Matthew Hoyland</title>
+  <meta name="description" content="How Matthew Hoyland took I Want Out, a Denver weekend planner for skiing, hiking and biking, from idea to a live app on a $0 budget.">
+  <meta name="author" content="Matthew Hoyland">
+  <link rel="canonical" href="https://matthewhoyland.com/i-want-out/">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <meta property="og:site_name" content="Matthew Hoyland">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://matthewhoyland.com/i-want-out/">
+  <meta property="og:title" content="I Want Out: a 0 to 1 product case study">
+  <meta property="og:description" content="A Denver weekend planner for skiing, hiking and biking, taken from idea to a live app on a $0 budget.">
+  <meta property="og:image" content="https://matthewhoyland.com/i-want-out/desktop.jpg">
+  <meta property="og:image:alt" content="I Want Out home screen with a Best bet this weekend card">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="I Want Out: a 0 to 1 product case study">
+  <meta name="twitter:description" content="A Denver weekend planner for skiing, hiking and biking, taken from idea to a live app on a $0 budget.">
+  <meta name="twitter:image" content="https://matthewhoyland.com/i-want-out/desktop.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="case">
+  <a class="skip" href="#story">Skip to case study</a>
+  <header class="case-hero">
+    <div class="wrap">
+      <a class="back" href="/#building">← Back to portfolio</a>
+      <p class="availability">Live at iwantout.app · Friends beta this winter</p>
+      <h1>I Want Out</h1>
+      <p class="pitch">A weekend planner for Denver skiers, hikers and bikers. It answers one question: where should we go, when should we leave, and who’s coming?</p>
+      <div class="links"><a class="button" href="https://iwantout.app">Try the app ↗</a><a href="#story">Read the case study ↓</a></div>
+    </div>
+  </header>
+
+  <main class="wrap" id="story">
+    <dl class="facts">
+      <div><dt>My role</dt><dd>Product manager and builder. I set the strategy, priorities and scope, and reviewed every release.</dd></div>
+      <div><dt>Timeline</dt><dd>December 2026, from first commit to live app with a custom domain</dd></div>
+      <div><dt>Budget</dt><dd>$0 a month to run, on free tiers only. The domain is the one cost.</dd></div>
+      <div><dt>Built with</dt><dd>Claude and Codex writing most of the code under my direction</dd></div>
+    </dl>
+
+    <div class="metrics">
+      <div><strong>11 of 11</strong>backlog features shipped in the first release cycle</div>
+      <div><strong>513</strong>US ski areas, plus Forest Service trails for hiking and biking</div>
+      <div><strong>$0</strong>monthly running cost on Cloudflare’s free plan</div>
+    </div>
+
+    <section>
+      <figure class="shots">
+        <img src="desktop.jpg" width="1200" height="560" alt="I Want Out on desktop: the planner form and a Best bet this weekend card recommending Eldora on Sunday, 40 miles and about 45 minutes away">
+        <img class="phone" src="phone.jpg" width="390" height="844" alt="I Want Out on a phone, showing the same Best bet card">
+      </figure>
+    </section>
+
+    <section class="prose">
+      <p class="label">The problem</p>
+      <h2>Weekend plans start in a group chat</h2>
+      <p>Front Range skiers usually pick a mountain the night before. Someone checks OpenSnow for snow, Google Maps and COtrip for I-70, and the Ikon or Epic app for their pass. Then everyone pastes screenshots into a group chat and argues about it.</p>
+      <p>Each app does one part well, but none of them puts snow, the drive, the pass and the group together in one decision. I live in Denver and have this problem most winter weekends, so I could reach the first users for free and watch them use it.</p>
+      <blockquote>The job to be done: “Tell me where to go this weekend, when to leave, and who’s coming.”</blockquote>
+    </section>
+
+    <section class="pair">
+      <article>
+        <p class="label">Who it’s for</p>
+        <h3>Narrow on purpose</h3>
+        <p><b>First:</b> Front Range skiers and riders who drive I-70 on weekends.</p>
+        <p><b>Then:</b> the same people hiking, biking and trail running in spring and summer. Keeping them through the off-season is what makes this an app rather than a winter bookmark.</p>
+      </article>
+      <article>
+        <p class="label">Positioning</p>
+        <h3>A planner, not another feed</h3>
+        <p>I Want Out sits on top of the specialist apps. It doesn’t try to beat OpenSnow’s forecasters or AllTrails’ trail database. It turns what they know into one plan you can send to friends.</p>
+      </article>
+    </section>
+
+    <section class="prose">
+      <p class="label">The vision</p>
+      <h2>Plan, don’t scroll</h2>
+      <p>Most outdoor apps borrow from social media: feeds, likes and followers. I made the opposite call. Success means more days outside, not more time in the app.</p>
+      <div class="pair inout">
+        <aside><b>In</b><span>Invite-only crews and dated plans</span><span>“Who’s going” and “I’m in”</span><span>Seats and carpools</span><span>Alerts only when they matter</span></aside>
+        <aside class="out"><b>Out</b><span>Feeds and infinite scroll</span><span>Likes, followers and comments</span><span>Public profiles</span><span>Ads</span></aside>
+      </div>
+      <p>That stance shaped the metrics too. I measure plans created and shared, not session length.</p>
+    </section>
+
+    <section class="prose">
+      <p class="label">Prioritization</p>
+      <h2>Ranking the backlog by value and effort</h2>
+      <p>I started with nine ideas, which grew into an 11-item list. I ranked them by how likely each was to bring a Denver friend back next weekend, against the effort. Anything that worked on the static site came first, because it could ship before any server existed.</p>
+      <ol class="steps">
+        <li><b>Multi-day snow totals.</b> The first thing skiers check, and it needed no server.</li>
+        <li><b>A Featured section.</b> Storms, bluebird powder days and avalanche caution.</li>
+        <li><b>Commute guidance.</b> I first framed it as an I-70 feature, then widened it to any route using state DOT data, starting with Colorado’s COtrip.</li>
+        <li><b>Parking and reservation notes, an installable app, and drive times.</b> Smaller wins that remove weekend friction.</li>
+        <li><b>Powder alerts, a ski day log, Ikon lift status, share cards, then friends and carpools.</b> The social layer comes last because it needs accounts.</li>
+      </ol>
+      <p>I also cut scope. Backcountry is hidden for now: the Colorado Avalanche Information Center’s terms require written permission to reuse its forecasts, and I didn’t want to launch avalanche information I couldn’t stand behind.</p>
+    </section>
+
+    <section class="prose">
+      <p class="label">Constraints and tradeoffs</p>
+      <h2>Shipping on a $0 budget</h2>
+      <p>The MVP had to cost nothing to run until people actually use it. That ruled out paid APIs and paid hosting and forced a few calls:</p>
+      <div class="tradeoffs">
+        <article><h4>Static now, server later</h4><p>I shipped a static site first so friends could try it, then moved to Cloudflare Workers and a free database for accounts, friends and drive times.</p></article>
+        <article><h4>Google sign-in over passwords</h4><p>The free Workers plan allows 10 ms of CPU per request, and secure password hashing goes well past that. Sign in with Google kept the plan free and removed password resets.</p></article>
+        <article><h4>Drive times that are allowed</h4><p>The free routing demo server we started on isn’t meant for public app traffic, so I picked openrouteservice. Its free plan fits a free, non-commercial app, with attribution. Google Routes can come later if the app ever charges.</p></article>
+        <article><h4>Licenses decide monetization</h4><p>The free weather API bans both ads and subscriptions. So the app stays free this season, a tip jar is the only revenue for now, and a paid plan waits for real usage.</p></article>
+      </div>
+    </section>
+
+    <section class="prose">
+      <p class="label">Iteration</p>
+      <h2>Testing it like a new user</h2>
+      <p>Before sharing it with friends, I ran a full review of the live app on a phone and a desktop, signed out, as a Denver user. The core worked, but the first 30 seconds felt generic. It found four high-severity issues:</p>
+      <ul class="checks">
+        <li>The browser called the weather API once per resort and hit the free quota. <b>Fix:</b> the server scans all 513 resorts every three hours and the app reads one cached response.</li>
+        <li>Featured showed a Denver user mountains 1,000+ miles away. <b>Fix:</b> I replaced it with one <b>Best bet this weekend</b> card limited to your drive range: where, which day, and when to leave.</li>
+        <li>Road alerts for a Loveland trip included a closure near Steamboat. <b>Fix:</b> only events on your route are shown.</li>
+        <li>Cards said “Checking forecast…” until you scrolled. <b>Fix:</b> snow fills from the cached scan.</li>
+      </ul>
+      <p>The review also reordered what came next. Best bet, invite links with “who’s going”, and powder alerts within your drive range moved to the top, because those give people a reason to come back every week.</p>
+      <figure class="shots single"><img src="hike-dark.jpg" width="1200" height="400" alt="I Want Out in dark mode with Hiking selected, showing a green accent and a forest illustration"><figcaption>The design refresh gave each activity its own color: blue for skiing, green for hiking, orange for biking and violet for running.</figcaption></figure>
+    </section>
+
+    <section class="prose">
+      <p class="label">How I worked</p>
+      <h2>Directing AI as the engineering team</h2>
+      <p>I built I Want Out with Claude and Codex writing most of the code. My job was the product job: choosing the audience, ranking the backlog, writing the asks, reviewing previews before each merge and deciding what to cut. Every change went through a pull request with a preview deployment I could try on my phone.</p>
+      <p>Working this way let me ship the whole first backlog in days. It also made the PM skills more important, not less. Clear problem statements and firm scope were what kept the output useful.</p>
+    </section>
+
+    <section class="prose results">
+      <p class="label">Results</p>
+      <h2>Beta results coming this winter</h2>
+      <p>The friends beta starts in Denver this ski season, then grows through friends of friends. I set the gates before launch, so the next step depends on usage rather than a date.</p>
+      <div class="metrics pending">
+        <div><strong>TBD</strong>weekly active users<small>Target: 30 to open Phase 2</small></div>
+        <div><strong>TBD</strong>week-4 retention<small>Target: 30%</small></div>
+        <div><strong>TBD</strong>plans shared per week<small>Target: 10</small></div>
+      </div>
+      <p>I’ll update this section with real numbers and what I changed because of them.</p>
+    </section>
+
+    <section class="prose">
+      <p class="label">What I learned</p>
+      <h2>Takeaways</h2>
+      <ul class="checks">
+        <li><b>Constraints sharpen scope.</b> The $0 rule decided the architecture, the sign-in method and the business model before any debate started.</li>
+        <li><b>Read the data terms early.</b> Licenses ruled out ads and paused backcountry. Finding that out after launch would have been far more expensive.</li>
+        <li><b>A feature isn’t a decision.</b> Featured reported numbers. Best bet tells you where to go and when to leave, and that’s what people wanted.</li>
+      </ul>
+    </section>
+
+    <section id="contact"><h2>Want to talk about it?</h2><p>I’m happy to walk through the decisions behind I Want Out.</p>
+    <div class="links"><a href="mailto:mthoyland@gmail.com">mthoyland@gmail.com</a><a href="https://www.linkedin.com/in/matthewhoyland/">LinkedIn ↗</a><a href="/">Back to portfolio</a></div></section>
+  </main>
+  <footer class="wrap">© 2026 Matthew Hoyland <a href="#">Back to top ↑</a></footer>
+</body>
+</html>
